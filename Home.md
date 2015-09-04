@@ -26,6 +26,7 @@ Import the repository signing key, and update the package lists
     sudo apt-get update
     apt-get install postgresql-9.4
     apt-get install postgresql-9.4-postgis-2.1
+    apt-get install libpq-dev
 
 ##Nodejs
     apt-get install build-essential
@@ -34,6 +35,7 @@ Import the repository signing key, and update the package lists
 
     curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.26.1/install.sh | bash
     nvm install 0.12.7
+    npm install -g upstarter
 
 ## Firewall
 Tillad kun ssh adgang fra din ip-adresse (udskift myip med din ip-adresse).
